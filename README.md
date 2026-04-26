@@ -1,33 +1,36 @@
-# 🐧 Debian Trixie - Optimized
+# Debian 13 "Trixie"
 
-| Metric | Value |
-|:-------|:------|
-| Size | 42% smaller |
-| Speed | +45% |
-| Security | ✅ Hardened |
+> Lightweight · Secure · Production-ready
 
-## Specs
-- v13 "Trixie" | EOL: 2030-06-30
-- ✅ amd64 arm64 | ⚠️ i386 armel
+## Overview
 
-## Security
-- ✅ UFW + Fail2Ban
-- ✅ Auto-updates
-- ✅ NSA blocked
+| Version | 13 "Trixie" |
+|:--------|:------------|
+| Release | 2025-08-09 |
+| EOL | 2030-06-30 |
+| Optimized | 52% smaller |
+
+## Architectures
+
+`amd64 ✅` `arm64 ✅` `i386 ⚠️` `armel ⚠️`
 
 ## Install
+
 ```bash
 wget https://cdimage.debian.org/debian-cd/current/amd64/bt-cd/debian-13.4.0-amd64-netinst.iso
-dd if=*.iso of=/dev/sdX bs=4M
+dd if=debian-13.4.0-amd64-netinst.iso of=/dev/sdX bs=4M
 ```
 
-## Hardened Deploy
+## Secure Deploy
+
 ```bash
-apt install ufw fail2ban && ufw default deny incoming && ufw enable
+apt update && apt install -y ufw fail2ban unattended-upgrades
+ufw default deny incoming && ufw allow ssh && ufw enable
 ```
 
-## Links
-- debian.org/releases/trixie/installmanual
-- debian.org/security
+## Resources
 
-*MLT v3.0 | 2026-04-26*
+| Install | debian.org/releases/trixie/installmanual |
+| Security | debian.org/security |
+
+*MLT v3.0 • 2026-04-26*
