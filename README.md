@@ -30,7 +30,12 @@ ufw default deny incoming && ufw allow ssh && ufw enable
 
 ## Resources
 
-| Install | debian.org/releases/trixie/installmanual |
-| Security | debian.org/security |
+- Install: https://www.debian.org/releases/trixie/installmanual
+- Security: https://www.debian.org/security
+- Notes: https://www.debian.org/releases/trixie/releasenotes
+
+## GitHub
+
+https://github.com/tanmenglock/debian-trixie-source-code-optimizing
 
 *MLT v3.0 • 2026-04-26*
