@@ -1,6 +1,6 @@
 # Debian 13 "Trixie"
 
-> Lightweight · Secure · Production-ready
+> Lightweight · Secure · Producton-ready
 
 ## Overview
 
